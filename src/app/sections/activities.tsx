@@ -1,18 +1,19 @@
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Target, Footprints } from 'lucide-react';
+import { Target, Footprints, Award } from 'lucide-react';
 
 const activities = [
   {
     id: 'pilates',
-    title: 'Pilates',
-    description: 'Renforcez vos muscles profonds, améliorez votre posture et gagnez en souplesse grâce à notre programme de Pilates adapté à tous les niveaux.',
-    icon: Target,
+    title: 'Cours de Pilates',
+    description: 'Renforcez vos muscles profonds, améliorez votre posture et gagnez en souplesse grâce à notre programme de Pilates adapté à tous les niveaux, du débutant au confirmé.',
+    icon: Award,
     benefits: [
-      'Amélioration de la posture',
-      'Flexibilité et mobilité accrues',
-      'Réduction du stress',
+      'Amélioration de la posture et de l\'alignement corporel',
+      'Augmentation de la force, de la souplesse et de la mobilité',
+      'Réduction du stress et amélioration de la concentration',
+      'Prévention des blessures et rééducation',
     ],
   },
   {
@@ -22,8 +23,9 @@ const activities = [
     icon: Footprints,
     benefits: [
       'Amélioration de la condition cardiovasculaire',
-      'Renforcement musculaire complet',
-      'Activité sociale et conviviale',
+      'Renforcement musculaire complet du corps',
+      'Activité sociale et conviviale en plein air',
+      'Faible impact sur les articulations',
     ],
   },
 ];
