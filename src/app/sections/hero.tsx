@@ -23,7 +23,7 @@ export function HeroSection() {
       <div className="relative z-10 container px-4 md:px-6">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl font-headline sm:text-5xl md:text-6xl lg:text-7xl !leading-tight tracking-tighter">
-            Trouvez votre équilibre avec PostureEco
+            Trouvez votre équilibre avec POSTURECO
           </h1>
           <p className="mt-4 max-w-xl mx-auto font-body text-base md:text-xl text-primary-foreground/90">
             Découvrez les bienfaits du Pilates et de la Marche Nordique pour améliorer votre condition physique, lien social et qualité de vie.

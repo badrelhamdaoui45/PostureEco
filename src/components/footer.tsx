@@ -8,7 +8,7 @@ export function Footer() {
           <p className="text-xs text-muted-foreground">Association Pilates et Marche Nordique, Loisir</p>
         </div>
         <p className="text-xs text-muted-foreground text-center">
-          &copy; {currentYear} PostureEco. Association créée en 2011.
+          &copy; {currentYear} POSTURECO. Association créée en 2011.
         </p>
       </div>
     </footer>

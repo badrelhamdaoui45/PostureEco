@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'PostureEco Hub',
+  title: 'POSTURECO',
   description: 'Association Pilates et Marche Nordique, Loisir',
 };
 
