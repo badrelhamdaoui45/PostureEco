@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A serene landscape with a clear blue sky, evoking a sense of calm and well-being.",
+      "imageUrl": "https://picsum.photos/seed/herobackground/1920/1080",
+      "imageHint": "serene landscape"
+    },
+    {
+      "id": "pilates",
+      "description": "Woman doing pilates exercise on a mat in a bright room.",
+      "imageUrl": "https://picsum.photos/seed/pilates/600/400",
+      "imageHint": "pilates yoga"
+    },
+    {
+      "id": "nordic-walking",
+      "description": "Group of people doing nordic walking in a park.",
+      "imageUrl": "https://picsum.photos/seed/nordicwalking/600/400",
+      "imageHint": "nordic walking"
+    },
+    {
+      "id": "map-fallback",
+      "description": "A stylized map of a city.",
+      "imageUrl": "https://picsum.photos/seed/map/600/450",
+      "imageHint": "city map"
+    }
+  ]
 }
