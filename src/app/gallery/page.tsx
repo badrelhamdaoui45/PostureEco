@@ -4,14 +4,14 @@ import { Footer } from '@/components/footer';
 import { Camera } from 'lucide-react';
 
 const galleryImages = [
-  { id: 'p1', src: 'https://picsum.photos/seed/p1/600/400', alt: 'Pilates class in action', hint: 'pilates class' },
-  { id: 'p2', src: 'https://picsum.photos/seed/p2/400/600', alt: 'Nordic walking group', hint: 'nordic walking' },
-  { id: 'p3', src: 'https://picsum.photos/seed/p3/600/400', alt: 'Stretching exercises', hint: 'stretching pilates' },
-  { id: 'p4', src: 'https://picsum.photos/seed/p4/600/400', alt: 'Outdoor activity', hint: 'outdoor activity' },
-  { id: 'p5', src: 'https://picsum.photos/seed/p5/400/600', alt: 'Group photo of members', hint: 'group photo' },
-  { id: 'p6', src: 'https://picsum.photos/seed/p6/600/400', alt: 'Pilates equipment', hint: 'pilates equipment' },
-  { id: 'p8', src: 'https://picsum.photos/seed/p8/600/400', alt: 'Enjoying the landscape', hint: 'landscape nature' },
-  { id: 'p9', src: 'https://picsum.photos/seed/p9/400/600', alt: 'Close-up of Nordic walking poles', hint: 'walking poles' },
+  { id: 'p1', src: '/P1.png', alt: 'Pilates class in action', hint: 'pilates class', width: 600, height: 400 },
+  { id: 'p2', src: '/P2.png', alt: 'Nordic walking group', hint: 'nordic walking', width: 400, height: 600 },
+  { id: 'p3', src: '/P3.png', alt: 'Stretching exercises', hint: 'stretching pilates', width: 600, height: 400 },
+  { id: 'p4', src: '/P4.png', alt: 'Outdoor activity', hint: 'outdoor activity', width: 600, height: 400 },
+  { id: 'p5', src: '/P5.png', alt: 'Group photo of members', hint: 'group photo', width: 400, height: 600 },
+  { id: 'p6', src: '/P6.png', alt: 'Pilates equipment', hint: 'pilates equipment', width: 600, height: 400 },
+  { id: 'p8', src: '/P8.png', alt: 'Enjoying the landscape', hint: 'landscape nature', width: 600, height: 400 },
+  { id: 'p9', src: '/P9.png', alt: 'Close-up of Nordic walking poles', hint: 'walking poles', width: 400, height: 600 },
 ];
 
 export default function GalleryPage() {
@@ -36,8 +36,8 @@ export default function GalleryPage() {
                   <Image
                     src={image.src}
                     alt={image.alt}
-                    width={600}
-                    height={400}
+                    width={image.width}
+                    height={image.height}
                     className="h-auto w-full rounded-lg object-cover shadow-lg transition-transform duration-300 hover:scale-105"
                     data-ai-hint={image.hint}
                   />
