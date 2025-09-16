@@ -27,7 +27,7 @@ export function AboutSection() {
           <div className="space-y-2">
             <h2 className="text-3xl font-headline font-bold tracking-tighter sm:text-5xl">À Propos de Nous</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Notre mission : le développement de la pratique de l'activité physique dans un but de bien-être et de lien social.
+              Notre mission est de promouvoir la pratique du Pilates et de la marche nordique comme activités de loisir pour maintenir une excellente condition physique. Nous nous engageons à informer sur les multiples bienfaits de l'activité physique, tels que l'amélioration de la santé, le renforcement du lien social et l'augmentation de la qualité de vie.
             </p>
           </div>
         </div>
