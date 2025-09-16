@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Target, Footprints, Award } from 'lucide-react';
 
 const activities = [
@@ -15,6 +14,11 @@ const activities = [
       'Réduction du stress et amélioration de la concentration',
       'Prévention des blessures et rééducation',
     ],
+    image: {
+        imageUrl: '/P1.png',
+        description: 'Woman doing pilates exercise on a mat in a bright room.',
+        imageHint: 'pilates yoga',
+    }
   },
   {
     id: 'nordic-walking',
@@ -27,6 +31,11 @@ const activities = [
       'Activité sociale et conviviale en plein air',
       'Faible impact sur les articulations',
     ],
+    image: {
+        imageUrl: '/P2.png',
+        description: 'Group of people doing nordic walking in a park.',
+        imageHint: 'nordic walking',
+    }
   },
 ];
 
@@ -44,7 +53,7 @@ export function ActivitiesSection() {
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:gap-12 lg:max-w-none mt-12">
           {activities.map((activity) => {
-            const image = PlaceHolderImages.find((p) => p.id === activity.id);
+            const image = activity.image;
             return (
               <Card key={activity.id} className="h-full flex flex-col transition-shadow duration-300 hover:shadow-xl hover:border-primary/50">
                 <CardHeader>

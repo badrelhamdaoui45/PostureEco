@@ -7,4 +7,5 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
+// This is now unused on the homepage, but we'll keep it for now.
 export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;

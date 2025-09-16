@@ -1,11 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowDown } from "lucide-react";
 
 export function HeroSection() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
+  const heroImage = {
+    imageUrl: "/P8.png",
+    description: "A serene landscape with a clear blue sky, evoking a sense of calm and well-being.",
+    imageHint: "serene landscape"
+  };
 
   return (
     <section className="relative w-full h-[60dvh] min-h-[400px] flex items-center justify-center text-center text-white">
