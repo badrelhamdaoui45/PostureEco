@@ -11,12 +11,12 @@ const associationInfo = [
 ];
 
 const boardMembers = [
-  "Crochet Alain",
-  "Qarbal Christine",
-  "Prouvost Marie",
-  "Handschin Marie-Thérèse",
-  "Bourrin Isabelle",
-  "Dalmas Agnes",
+    { name: "Crochet Alain", role: "Président" },
+    { name: "Qarbal Christine", role: "Trésorier" },
+    { name: "Prouvost Marie", role: "Secrétaire général" },
+    { name: "Handschin Marie-Thérèse", role: "Chargé de mission" },
+    { name: "Bourrin Isabelle", role: "Responsable des formations" },
+    { name: "Dalmas Agnes", role: "Chargé de mission" },
 ];
 
 export function AboutSection() {
@@ -64,11 +64,14 @@ export function AboutSection() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <ul className="space-y-3">
-                  {boardMembers.map((name) => (
-                    <li key={name} className="flex items-center gap-3">
-                       <div className="h-2 w-2 rounded-full bg-primary" />
-                       <span className="text-sm">{name}</span>
+                <ul className="space-y-4">
+                  {boardMembers.map((member) => (
+                    <li key={member.name} className="flex items-start gap-3">
+                       <div className="mt-1 h-2 w-2 rounded-full bg-primary" />
+                       <div>
+                         <p className="font-semibold">{member.name}</p>
+                         <p className="text-sm text-muted-foreground">{member.role}</p>
+                       </div>
                     </li>
                   ))}
                 </ul>
