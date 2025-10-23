@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { PersonStanding, Menu } from "lucide-react";
+import { PersonStanding, Menu, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetClose } from "@/components/ui/sheet";
 
 const navLinks = [
   { href: "/#activities", label: "Activités" },
   { href: "/gallery", label: "Galerie" },
+  { href: "/team", label: "L'équipe" },
   { href: "/#about", label: "À Propos" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#contact", label: "Contact" },
