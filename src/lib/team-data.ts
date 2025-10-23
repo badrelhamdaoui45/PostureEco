@@ -11,7 +11,7 @@ export const teamMembers: TeamMember[] = [
     id: 'PE23',
     name: 'Bourrin Isabelle',
     role: 'Responsable des formations',
-    imageUrl: 'https://picsum.photos/seed/PE23/400/400',
+    imageUrl: '/Generated Image September 16, 2025 - 7_46PM.png',
     imageHint: 'portrait photo',
   },
   // You can add more team members here in the future
