@@ -2,9 +2,10 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { teamMembers, type TeamMember } from '@/lib/team-data';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { UserCircle, ShieldCheck } from 'lucide-react';
+import { ShieldCheck } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
 
 type TeamMemberPageProps = {
   params: {
@@ -24,7 +25,15 @@ export default function TeamMemberPage({ params }: TeamMemberPageProps) {
             {member ? (
               <Card className="w-full max-w-md">
                 <CardHeader className="items-center">
-                  <UserCircle className="h-24 w-24 text-primary" />
+                  <div className="relative h-32 w-32 rounded-full overflow-hidden border-4 border-primary/20 shadow-lg">
+                    <Image
+                      src={member.imageUrl}
+                      alt={`Portrait de ${member.name}`}
+                      fill
+                      className="object-cover"
+                      data-ai-hint={member.imageHint}
+                    />
+                  </div>
                   <CardTitle className="font-headline text-3xl mt-4">{member.name}</CardTitle>
                   <CardDescription className="flex items-center gap-2">
                     <ShieldCheck className="h-5 w-5 text-accent" />
