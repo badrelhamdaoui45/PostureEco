@@ -1,28 +1,24 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ArrowDown } from "lucide-react";
 
 export function HeroSection() {
-  const heroImage = {
-    imageUrl: "/P8.png",
-    description: "A serene landscape with a clear blue sky, evoking a sense of calm and well-being.",
-    imageHint: "serene landscape"
-  };
+  const videoSrc = "/Generated File October 23, 2025 - 7_59PM.mp4";
 
   return (
-    <section className="relative w-full h-[60dvh] min-h-[400px] flex items-center justify-center text-center text-white">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
-        />
-      )}
-      <div className="absolute inset-0 bg-black/50" />
+    <section className="relative w-full h-[60dvh] min-h-[400px] flex items-center justify-center text-center text-white overflow-hidden">
+      <video
+        src={videoSrc}
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute top-1/2 left-1/2 w-full h-full min-w-full min-h-full object-cover transform -translate-x-1/2 -translate-y-1/2"
+        poster="/P8.png"
+      >
+        Your browser does not support the video tag.
+      </video>
+      <div className="absolute inset-0 bg-black/30" />
       <div className="relative z-10 container px-4 md:px-6">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl font-headline sm:text-5xl md:text-6xl lg:text-7xl !leading-tight tracking-tighter">
