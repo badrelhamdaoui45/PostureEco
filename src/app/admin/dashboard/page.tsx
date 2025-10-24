@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { User, CreditCard, Calendar, LogOut, Loader2, AlertTriangle } from 'lucide-react';
+import { User, CreditCard, Calendar, LogOut, Loader2, AlertTriangle, FileText } from 'lucide-react';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 
@@ -68,8 +68,8 @@ export default function AdminDashboardPage() {
                     </Button>
                 </div>
                 
-                <div className="grid gap-8 md:grid-cols-3">
-                    <div className="md:col-span-1">
+                <div className="grid gap-8 lg:grid-cols-3">
+                    <div className="lg:col-span-1">
                         <Card>
                             <CardHeader>
                                 <CardTitle className="flex items-center gap-3 font-headline">
@@ -84,30 +84,42 @@ export default function AdminDashboardPage() {
                         </Card>
                     </div>
 
-                    <div className="md:col-span-2 grid gap-8">
+                    <div className="lg:col-span-2 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                          <Card>
                             <CardHeader>
-                                <CardTitle className="flex items-center gap-3 font-headline">
-                                    <CreditCard className="h-6 w-6 text-primary" />
+                                <CardTitle className="flex items-center gap-3 font-headline text-lg">
+                                    <CreditCard className="h-5 w-5 text-primary" />
                                     Paiements
                                 </CardTitle>
                                 <CardDescription>Ceci est une section de démonstration.</CardDescription>
                             </CardHeader>
                             <CardContent>
-                                <p className="text-muted-foreground">La liste des paiements récents des membres apparaîtrait ici.</p>
+                                <p className="text-muted-foreground text-sm">La liste des paiements récents des membres apparaîtrait ici.</p>
                             </CardContent>
                         </Card>
                         
                         <Card>
                             <CardHeader>
-                                <CardTitle className="flex items-center gap-3 font-headline">
-                                    <Calendar className="h-6 w-6 text-primary" />
+                                <CardTitle className="flex items-center gap-3 font-headline text-lg">
+                                    <Calendar className="h-5 w-5 text-primary" />
                                     Cours à venir
                                 </CardTitle>
                                 <CardDescription>Ceci est une section de démonstration.</CardDescription>
                             </CardHeader>
                              <CardContent>
-                                <p className="text-muted-foreground">Le planning des prochains cours serait affiché ici.</p>
+                                <p className="text-muted-foreground text-sm">Le planning des prochains cours serait affiché ici.</p>
+                            </CardContent>
+                        </Card>
+                        <Card>
+                            <CardHeader>
+                                <CardTitle className="flex items-center gap-3 font-headline text-lg">
+                                    <FileText className="h-5 w-5 text-primary" />
+                                    Documents
+                                </CardTitle>
+                                <CardDescription>Ceci est une section de démonstration.</CardDescription>
+                            </CardHeader>
+                             <CardContent>
+                                <p className="text-muted-foreground text-sm">La gestion des documents (inscriptions, etc.) se ferait ici.</p>
                             </CardContent>
                         </Card>
                     </div>
