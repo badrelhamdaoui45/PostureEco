@@ -89,7 +89,7 @@ export default function AdminDashboardPage() {
                             <CardHeader>
                                 <CardTitle className="flex items-center gap-3 font-headline">
                                     <CreditCard className="h-6 w-6 text-primary" />
-                                    Paiements (Placeholder)
+                                    Paiements
                                 </CardTitle>
                                 <CardDescription>Ceci est une section de démonstration.</CardDescription>
                             </CardHeader>
@@ -102,7 +102,7 @@ export default function AdminDashboardPage() {
                             <CardHeader>
                                 <CardTitle className="flex items-center gap-3 font-headline">
                                     <Calendar className="h-6 w-6 text-primary" />
-                                    Cours à venir (Placeholder)
+                                    Cours à venir
                                 </CardTitle>
                                 <CardDescription>Ceci est une section de démonstration.</CardDescription>
                             </CardHeader>
